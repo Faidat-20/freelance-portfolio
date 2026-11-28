@@ -22,7 +22,7 @@ const SELECTED_PROJECTS = [
     category: 'E-commerce',
     role: 'Full-Stack Developer',
     image: '/images/projects/jikes-cosmetics.png',
-    stack: ['Node.js', 'JavaScript', 'HTML', 'CSS'],
+    stack: ['Node.js', 'JavaScript', 'HTML', 'CSS', 'MongoDB'],
     link: 'https://github.com/Faidat-20/JC-Website',
     linkLabel: 'View source code',
     description:
@@ -35,7 +35,7 @@ const SELECTED_PROJECTS = [
     role: 'Full-Stack Developer',
     status: 'Paused',
     image: '/images/projects/jomi-global.png',
-    stack: ['PHP', 'JavaScript', 'CSS'],
+    stack: ['PHP', 'JavaScript', 'CSS', 'SQL'],
     link: 'https://github.com/Faidat-20/JomiGlobal',
     linkLabel: 'View source code',
     description:
